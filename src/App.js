@@ -1,25 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
+// src/App.js
+import DescribingUI from "./components/DescribingUI";
+import Interactivity from "./components/Interactivity";
+import StateManagement from "./components/StateManagement";
+import EscapeHatches from "./components/EscapeHatches";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ fontFamily: "Arial, sans-serif", padding: "20px" }}>
+      <h1>React Learn – Four Sections</h1>
+      <DescribingUI />
+      <Interactivity />
+      <StateManagement />
+      <EscapeHatches />
     </div>
   );
 }
-
-export default App;
